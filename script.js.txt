@@ -1,0 +1,11 @@
+function checkPassword() {
+  const input = document.getElementById("password-input").value;
+  const correctPassword = "askim"; // Şifreni buraya yaz
+
+  if (input === correctPassword) {
+    document.getElementById("password-screen").style.display = "none";
+    document.getElementById("main-content").style.display = "block";
+  } else {
+    alert("Yanlış şifre 😢");
+  }
+}
